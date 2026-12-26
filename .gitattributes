@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+# Preserve the Excel-friendly byte order mark and CSV line endings.
+*.csv -text whitespace=cr-at-eol
+# Generated SRT files include a blank separator after the final cue.
+*.srt whitespace=-blank-at-eof
+*.zip binary

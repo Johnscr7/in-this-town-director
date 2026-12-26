@@ -1,0 +1,793 @@
+{
+  "title": "ऐनाभित्र · Inside the Mirror",
+  "language": "ne-NP",
+  "fps": 30,
+  "frames": 735,
+  "timing": "planned",
+  "source": "Original fictional rehearsal. No recording or alignment. Times and gain changes are proposals.",
+  "research": "Compare a visible contradiction with an explanation alone. Ask which day the mirror shows and why the older sister moved. No retention data.",
+  "cast": {
+    "Mina": "Older sister, 1.55 m. Teal cuffs, long black hair. Start seated with loose hair in the present. A red thread on the right wrist identifies her hands.",
+    "Tara": "Younger sister, 1.22 m. Ochre sleeves and loose hair. Wait offscreen until called.",
+    "Ama": "Mother in yesterday’s mirror only. Indigo sleeves, silver bangle on the left wrist. Same bangle in the portrait."
+  },
+  "setPlan": "Fictional home above a tailor’s shop. Metres, +Y up. Mirror on wall Z=0 facing +Z, spans X ±0.92 and Y 0.36–1.98. Low stool at (0,0,0.92), seated gaze Y 1.12. Braid from Z 1.40. Portrait at (1.44,1.27,0.12), entry at X −1.7. Window left. Remain on +X side of the stool axis. The mirror shows this room exactly one day earlier. It never follows today's gestures.",
+  "lines": [
+    {
+      "intent": "Tell one friend the local rule as ordinary news.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          0,
+          9,
+          "यो",
+          "Light pickup, link forward",
+          "Eyes on the silver edge"
+        ],
+        [
+          9,
+          27,
+          "सहरमा",
+          "Even, barely stress the last vowel",
+          "Keep chin still, loose hair in foreground"
+        ],
+        [
+          27,
+          46,
+          "ऐनाले",
+          "Round the noun, one small pitch lift",
+          "Look inward to the glass, not to lens"
+        ]
+      ]
+    },
+    {
+      "intent": "Land the impossible part without explaining it.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          46,
+          64,
+          "हिजो",
+          "Small precise accent, lengthen slightly",
+          "Yesterday’s fingers cross two strands, today's hair remains loose"
+        ],
+        [
+          64,
+          87,
+          "देखाउँछ।",
+          "Let pitch fall, release cleanly",
+          "Mina holds her look as the braid appears"
+        ]
+      ]
+    },
+    {
+      "intent": "Try to believe the routine has continued.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          96,
+          115,
+          "त्यसैले",
+          "Connected, a little warmer",
+          "Today's wrist lifts toward her hair"
+        ],
+        [
+          115,
+          127,
+          "आज",
+          "Slight rise, clear onset",
+          "Tilt her head toward the expected touch"
+        ],
+        [
+          127,
+          140,
+          "पनि",
+          "Light continuation without a new accent",
+          "Hold that lean"
+        ]
+      ]
+    },
+    {
+      "intent": "Speak to a person who knew her.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          140,
+          163,
+          "आमाले",
+          "Gentle low onset, keep the vowels clear",
+          "Yesterday's bangle settles beside the braid"
+        ],
+        [
+          163,
+          176,
+          "मेरो",
+          "Fold into the next noun",
+          "Mina's eyes lower toward the reflected hand"
+        ],
+        [
+          176,
+          192,
+          "कपाल",
+          "Keep warm, move forward",
+          "Reflected thumb separates the final lock"
+        ],
+        [
+          192,
+          225,
+          "बाटिदिनुभयो।",
+          "Unhurried respectful ending, finish before breath",
+          "Mother ties the reflected ribbon while today's hand closes on empty air"
+        ]
+      ]
+    },
+    {
+      "intent": "Correct yourself softly after the breath.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          245,
+          278,
+          "ऐनाभित्र।",
+          "Almost private, support the last consonant, fall away",
+          "Mina's fingers touch only her loose hair, then stop"
+        ]
+      ]
+    },
+    {
+      "intent": "Leave space for what is outside the glass.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          300,
+          317,
+          "बाहिर",
+          "Break the warm tone, use a narrower range",
+          "Eyes move toward the ledge"
+        ],
+        [
+          317,
+          326,
+          "त…",
+          "Short suspension, no second attack",
+          "Keep head still, let gaze arrive first"
+        ]
+      ]
+    },
+    {
+      "intent": "Name the person before the evidence.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          346,
+          365,
+          "आमाको",
+          "Low, close, keep the breath steady",
+          "Show a familiar bangle in the photograph"
+        ],
+        [
+          365,
+          388,
+          "फोटोमा",
+          "Slow into the final vowel",
+          "The edge of the portrait leads down"
+        ]
+      ]
+    },
+    {
+      "intent": "Let the object say what happened.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          388,
+          406,
+          "माला",
+          "Supported soft stress, no sob",
+          "Reveal the garland resting on the frame"
+        ],
+        [
+          406,
+          427,
+          "थियो।",
+          "Resolve downward, then leave air",
+          "Mina stays offscreen. Hold the portrait completely still"
+        ]
+      ]
+    },
+    {
+      "intent": "Think about what the next morning will show.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          452,
+          471,
+          "भोलि",
+          "Quiet onset, slight upward question",
+          "Look back to the empty side of the stool"
+        ],
+        [
+          471,
+          481,
+          "यही",
+          "Link directly",
+          "Trace its corner with her thumb"
+        ],
+        [
+          481,
+          504,
+          "ऐनामा",
+          "Keep one breath, narrow the pitch",
+          "Find the same corner in the mirror"
+        ]
+      ]
+    },
+    {
+      "intent": "Admit the loneliness to yourself.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          504,
+          513,
+          "म",
+          "Keep small, no new breath",
+          "Mina draws in her elbows"
+        ],
+        [
+          513,
+          536,
+          "एक्लै",
+          "Hold the first part longer, let the sound thin",
+          "She makes room beside her"
+        ],
+        [
+          536,
+          554,
+          "हुन्थेँ।",
+          "Fall gently, retain nasal ending",
+          "She turns toward the entry"
+        ]
+      ]
+    },
+    {
+      "intent": "Make a small decision without suddenly sounding happy.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          564,
+          576,
+          "मैले",
+          "A firmer, connected pickup",
+          "Mina raises the hand with the red thread"
+        ],
+        [
+          576,
+          596,
+          "बहिनीलाई",
+          "Warm the name of the relationship, unhurried",
+          "Curl two fingers once toward Tara"
+        ],
+        [
+          596,
+          616,
+          "बोलाएँ।",
+          "Release outward, soft open finish",
+          "Tara steps to the stool as Mina stands"
+        ]
+      ]
+    },
+    {
+      "intent": "Complete the gesture, let the image have the ending.",
+      "speaker": "Mina · reflective voice-over",
+      "words": [
+        [
+          625,
+          634,
+          "अनि",
+          "Soft bridge on one breath",
+          "Mina gathers the loose strands"
+        ],
+        [
+          634,
+          645,
+          "उसको",
+          "Give the smallest emphasis to the new owner",
+          "Tara leans toward Mina's wrist"
+        ],
+        [
+          645,
+          657,
+          "कपाल",
+          "Connect the repeated noun",
+          "Separate strands in the same order as Ama"
+        ],
+        [
+          657,
+          677,
+          "बाटिदिएँ।",
+          "Plain and warm, land quietly without a smile in the voice",
+          "Mina crosses the first lock, copying the earlier hand movement"
+        ]
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "A",
+      "in": 0,
+      "out": 96,
+      "frame": "Over shoulder · two different mornings",
+      "from": [
+        0.72,
+        1.29,
+        2.46,
+        0,
+        1.24,
+        0.06,
+        47,
+        0
+      ],
+      "to": [
+        0.53,
+        1.26,
+        2.12,
+        0,
+        1.2,
+        0.06,
+        44,
+        0
+      ],
+      "ease": "smooth",
+      "focus": "Mirror image of the crossing fingers. Keep loose hair soft but distinct.",
+      "action": "Mina sits still. In yesterday's image a familiar hand braids her hair. Separate the two hair silhouettes.",
+      "set": "Near loose lock · middle wooden rim · distant room in glass. Crop the right ledge.",
+      "light": "Soft left morning, highlight the silver bangle.",
+      "reflection": "Yesterday only. The loose lock in front belongs to today. No portrait.",
+      "cut": "Cut from reflected fingers to the lifted real wrist."
+    },
+    {
+      "id": "B",
+      "in": 96,
+      "out": 140,
+      "frame": "Side medium · anticipate touch",
+      "from": [
+        1.65,
+        1.2,
+        1.22,
+        0,
+        1.03,
+        0.9,
+        44,
+        0
+      ],
+      "to": [
+        1.65,
+        1.2,
+        1.22,
+        0,
+        1.03,
+        0.9,
+        44,
+        0
+      ],
+      "ease": "hold",
+      "focus": "Eye then wrist, keep both sharp.",
+      "action": "Seated Mina leans a few degrees toward an absent hand. Her own hand rises.",
+      "set": "Window edge · teal sleeve and cheek · soft fabric rolls.",
+      "light": "Same window key with cheek bounce.",
+      "reflection": "Mirror and portrait out of frame.",
+      "cut": "Match the lifted hand to the mirrored bangle."
+    },
+    {
+      "id": "C",
+      "in": 140,
+      "out": 232,
+      "frame": "Glass insert · the old routine",
+      "from": [
+        0.5,
+        1.25,
+        0.87,
+        0.245,
+        1.22,
+        0,
+        22,
+        0
+      ],
+      "to": [
+        0.43,
+        1.25,
+        0.79,
+        0.212,
+        1.22,
+        0,
+        20,
+        0
+      ],
+      "ease": "smooth",
+      "focus": "Bangle, then the tie. Aim through the glass at the virtual hands.",
+      "action": "Yesterday Ama finishes the braid over one shoulder, clear of Mina's silhouette. Outside the crop, today's fingers close on air.",
+      "set": "A faint speck on glass · reflected fingers, braid and indigo cuff · crop faces.",
+      "light": "Narrow silver glint, hold exposure.",
+      "reflection": "Render the previous day from the reflected camera. Do not include present wrist in that pass.",
+      "cut": "Cut after the tie. Preserve the direction of fingers."
+    },
+    {
+      "id": "D",
+      "in": 232,
+      "out": 346,
+      "frame": "Close profile · correction",
+      "from": [
+        1.24,
+        1.2,
+        0.58,
+        0,
+        1.11,
+        0.89,
+        36,
+        0
+      ],
+      "to": [
+        1.24,
+        1.2,
+        0.58,
+        0,
+        1.11,
+        0.89,
+        36,
+        0
+      ],
+      "ease": "hold",
+      "focus": "Near eye and real, unbraided strand.",
+      "action": "Mina stops moving. Only her eyes turn toward the right ledge before the cut.",
+      "set": "Soft cuff · loose hair and cheek · quiet rear wall.",
+      "light": "Soft edge on hair, no new light cue.",
+      "reflection": "Mirror behind camera. No portrait visible.",
+      "cut": "Use the eye line to motivate the portrait insert."
+    },
+    {
+      "id": "E",
+      "in": 346,
+      "out": 388,
+      "frame": "Tight portrait insert · identify Ama",
+      "from": [
+        1.48,
+        1.28,
+        0.66,
+        1.44,
+        1.28,
+        0.12,
+        14,
+        0
+      ],
+      "to": [
+        1.48,
+        1.28,
+        0.66,
+        1.44,
+        1.28,
+        0.12,
+        14,
+        0
+      ],
+      "ease": "hold",
+      "focus": "Bangle detail in the photograph only.",
+      "action": "No actor motion. Hold on the same left wrist.",
+      "set": "Photograph fills frame. Crop flowers beyond all four edges.",
+      "light": "Window bounce, tame glass hotspots.",
+      "reflection": "Matte print. No secondary reflection.",
+      "cut": "Cut wider on माला. No earlier flower, sound or caption."
+    },
+    {
+      "id": "F",
+      "in": 388,
+      "out": 452,
+      "frame": "Portrait context · the loss",
+      "from": [
+        1.54,
+        1.29,
+        1.25,
+        1.44,
+        1.27,
+        0.12,
+        43,
+        0
+      ],
+      "to": [
+        1.54,
+        1.29,
+        1.25,
+        1.44,
+        1.27,
+        0.12,
+        43,
+        0
+      ],
+      "ease": "hold",
+      "focus": "Garland over the frame.",
+      "action": "No movement. Hold after the last word.",
+      "set": "Ledge lip · portrait and marigold garland · pale wall.",
+      "light": "Same exposure. Avoid dramatic dimming.",
+      "reflection": "Matte print, keep the time mirror out of view.",
+      "cut": "Let the quiet tail finish before returning to Mina."
+    },
+    {
+      "id": "G",
+      "in": 452,
+      "out": 564,
+      "frame": "Medium profile · choice",
+      "from": [
+        1.98,
+        1.29,
+        1.24,
+        0,
+        0.96,
+        0.91,
+        49,
+        0
+      ],
+      "to": [
+        1.73,
+        1.24,
+        1.18,
+        0,
+        0.97,
+        0.91,
+        48,
+        0
+      ],
+      "ease": "smooth",
+      "focus": "Mina's gaze to the stool, then toward the door.",
+      "action": "She touches the corner, shifts weight onto both feet and turns her gaze to the doorway.",
+      "set": "Stool edge · face and thumb · door jamb at left.",
+      "light": "Window softness stays constant.",
+      "reflection": "Mirror outside crop, gaze lands offscreen.",
+      "cut": "Cut on the start of rising. Maintain door direction."
+    },
+    {
+      "id": "H",
+      "in": 564,
+      "out": 625,
+      "frame": "Wide two-shot · transfer the seat",
+      "from": [
+        1.69,
+        1.36,
+        3.41,
+        -0.32,
+        0.88,
+        0.98,
+        55,
+        0
+      ],
+      "to": [
+        1.36,
+        1.32,
+        3.29,
+        -0.21,
+        0.89,
+        0.98,
+        55,
+        0
+      ],
+      "ease": "smooth",
+      "focus": "Keep both bodies and the seat readable.",
+      "action": "Mina stands and steps behind the stool. Tara enters from screen left and sits. Mina raises both hands.",
+      "set": "Floor seam · two sisters · window and wooden frame.",
+      "light": "Warm reflected cloth, no change to the sun.",
+      "reflection": "Visible sliver still shows yesterday. Do not duplicate Tara.",
+      "cut": "Match Mina's hands arriving above Tara's shoulders."
+    },
+    {
+      "id": "I",
+      "in": 625,
+      "out": 735,
+      "frame": "Close insert · repeat the care",
+      "from": [
+        0.8,
+        1.31,
+        2.04,
+        0,
+        1.01,
+        1.04,
+        32,
+        0
+      ],
+      "to": [
+        0.8,
+        1.31,
+        2.04,
+        0,
+        1.01,
+        1.04,
+        32,
+        0
+      ],
+      "ease": "hold",
+      "focus": "Red thread and the first crossing of hair.",
+      "action": "Mina repeats the old braid motion. After the voice ends, Tara rests one hand on the teal cuff.",
+      "set": "Thread · fingers and hair · soft ochre shoulder. Exclude mirror.",
+      "light": "Window catches the wrist thread, no flare.",
+      "reflection": "Stay on today's real hands. No time jump.",
+      "cut": "Hold through the answering touch. End without narration or a CTA."
+    }
+  ],
+  "mix": [
+    [
+      0,
+      -8,
+      -5,
+      -4
+    ],
+    [
+      94,
+      -9,
+      -6,
+      -5
+    ],
+    [
+      148,
+      -10,
+      -7,
+      -6
+    ],
+    [
+      209,
+      -14,
+      -10,
+      -10
+    ],
+    [
+      232,
+      null,
+      -15,
+      null
+    ],
+    [
+      278,
+      null,
+      -15,
+      null
+    ],
+    [
+      346,
+      null,
+      -18,
+      null
+    ],
+    [
+      452,
+      null,
+      -18,
+      null
+    ],
+    [
+      554,
+      null,
+      -12,
+      null
+    ],
+    [
+      582,
+      null,
+      -9,
+      -9
+    ],
+    [
+      625,
+      null,
+      -7,
+      -7
+    ],
+    [
+      690,
+      null,
+      -6,
+      -6
+    ],
+    [
+      735,
+      null,
+      -10,
+      -9
+    ]
+  ],
+  "events": [
+    [
+      42,
+      46,
+      62,
+      "act",
+      "Yesterday's thumb crosses the lock"
+    ],
+    [
+      102,
+      112,
+      127,
+      "fx",
+      "Present sleeve brushes hair, near and dry"
+    ],
+    [
+      139,
+      151,
+      173,
+      "act",
+      "Silver bangle rotates into the window light"
+    ],
+    [
+      179,
+      202,
+      225,
+      "act",
+      "Tighten cloth tie in yesterday's plate"
+    ],
+    [
+      218,
+      235,
+      253,
+      "act",
+      "Today's palm closes, holds nothing"
+    ],
+    [
+      297,
+      309,
+      334,
+      "act",
+      "Shift eyes to the ledge"
+    ],
+    [
+      388,
+      388,
+      427,
+      "focus",
+      "Wider insert reveals garland, no impact sound"
+    ],
+    [
+      531,
+      551,
+      579,
+      "act",
+      "Weight over feet before rising"
+    ],
+    [
+      587,
+      600,
+      623,
+      "act",
+      "Tara steps in, turns and sits"
+    ],
+    [
+      611,
+      619,
+      625,
+      "fx",
+      "Low stool settles, very short wooden creak"
+    ],
+    [
+      638,
+      660,
+      679,
+      "act",
+      "Mirror the opening finger crossing in real space"
+    ],
+    [
+      684,
+      695,
+      718,
+      "act",
+      "Tara lays her hand over the sleeve"
+    ],
+    [
+      686,
+      696,
+      720,
+      "fx",
+      "Soft cloth movement, no musical return"
+    ]
+  ],
+  "quiet": [
+    [
+      232,
+      554,
+      "Correction, loss and thought. Supported voice and distant room only."
+    ]
+  ],
+  "soundCaptions": []
+}

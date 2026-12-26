@@ -1,0 +1,57 @@
+# Local credentials and provider configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+credentials*.json
+client_secret*.json
+secrets/
+.claude/settings.local.json
+.mcp.json
+
+# Private episode work and production media
+.work/
+episodes/
+my-review*/
+review-*/
+output/
+renders/
+recordings/
+analytics/
+*.wav
+*.flac
+*.m4a
+*.mp3
+*.mp4
+*.mov
+*.webm
+*.glb
+*.gltf
+*.blend
+*.blend1
+
+# Python, Node and packaging
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+build/
+*.zip
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

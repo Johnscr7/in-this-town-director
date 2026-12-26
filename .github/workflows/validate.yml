@@ -1,0 +1,37 @@
+name: Validate skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Check installable skill in isolation
+        run: |
+          git archive --format=zip --prefix=in-this-town-director/ --output="$RUNNER_TEMP/skill.zip" HEAD SKILL.md agents assets examples references scripts
+          unzip -q "$RUNNER_TEMP/skill.zip" -d "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/in-this-town-director"
+          test -s SKILL.md
+          python -B -S scripts/selftest.py
+          python scripts/board.py examples/mirror.json --out "$RUNNER_TEMP/mirror"
+          python scripts/board.py examples/kettle.json --out "$RUNNER_TEMP/kettle"
+          diff -r examples/review "$RUNNER_TEMP/mirror"
+          diff examples/kettle.html "$RUNNER_TEMP/kettle/review.html"
+      - name: Check camera framing and rig transforms
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --no-package-lock --no-save three@0.180.0
+          node scripts/test-three.mjs

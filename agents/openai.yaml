@@ -1,0 +1,4 @@
+interface:
+  display_name: "In This Town Director"
+  short_description: "Direct narrated 3D shorts from script to timed storyboard"
+  default_prompt: "Use $in-this-town-director to turn my town rule into a timed Nepali storyboard with word-level performance notes and a quiet payoff."

@@ -1,0 +1,19 @@
+{
+  "revision": 1,
+  "episode": "",
+  "phase": "research",
+  "request": "",
+  "approved_scope": [],
+  "assumptions": [],
+  "sources": [],
+  "board_file": null,
+  "take_version": null,
+  "timing": null,
+  "locked_anchors": [],
+  "checks_run": [],
+  "unverified": [],
+  "outputs": [],
+  "external_actions": [],
+  "pending_jobs": [],
+  "next_action": "Record the research question and comparison before drafting."
+}

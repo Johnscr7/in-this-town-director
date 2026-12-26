@@ -1,0 +1,125 @@
+{
+  "title": "In This Town | Half a Sandwich",
+  "language": "en",
+  "fps": 30,
+  "frames": 264,
+  "timing": "planned",
+  "source": "Original English board, vertical 9:16. Planned timing and levels only. No take or footage.",
+  "research": "Test whether the boil reads as a parent hiding hunger. Compare plate-first and face-first openings with the other cues matched. Count first-time viewers who explain both the lie and the return gesture. If people think the stove triggered it, make the cold trivet clearer before adding words. No results yet.",
+  "cast": {
+    "Dad": "Seated left, 1.73 m standing. Rust cuff, right hand pushes plate. Eyes at 1.24 m. Keep the smile he uses to send his daughter to school fed. Release it when she shares.",
+    "Jo": "Seated right on booster, 1.28 m standing. Yellow cuff, left hand free, eyes at 1.14 m. Hungry, then curious. Articulate eyes and fingers separately. Narration is older Jo remembering."
+  },
+  "setPlan": "Kitchen, metres. +Y up, +X screen right, camera +Z. Seats at (-.38,0,0) and (.38,0,0), both turned inward. Door -Z, closed. Window at (-1.4,1.9,-.5). Oak table y=.74, centre line x=0. Plate with two sandwich triangles moves along z=.16. Glass kettle behind it at (0,.74,-.14) on cork. No power or flame. Thin maple cutting board flush with tabletop at x=-.18, z=.16.",
+  "lines": [
+    {
+      "speaker": "Jo, older voice-over",
+      "intent": "Tell a classmate how breakfast works. Carry through the line break.",
+      "words": [
+        [0, 6, "In", "Easy pickup", "Dad already holds the plate rim."],
+        [6, 14, "this", "Link forward", "Jo watches the two triangles."],
+        [14, 27, "town,", "Small lift", "Dad starts the slide right."],
+        [27, 41, "kettles", "Crisp attack, keep moving", "Plate crosses under a still kettle."]
+      ]
+    },
+    {
+      "speaker": "Jo, older voice-over",
+      "intent": "Give one condition, then let Dad demonstrate.",
+      "words": [
+        [41, 53, "only", "Stress the first syllable", "Jo steadies the far rim."],
+        [53, 65, "boil", "Round the vowel", "Dad lets go."],
+        [65, 71, "when", "Light bridge", "He withdraws his hand."],
+        [71, 87, "somebody", "Single connected pulse", "Jo glances at his empty place."],
+        [87, 102, "lies.", "Settle low, finish the z", "Dad catches her looking."]
+      ]
+    },
+    {
+      "speaker": "Dad, on screen",
+      "intent": "Reassure her before she can offer you any.",
+      "words": [
+        [111, 118, "I", "Small supported onset", "Dad opens a practiced smile."],
+        [118, 135, "already", "Light and fluent", "Keep eyes on Jo."],
+        [135, 151, "ate.", "Land gently, finish the t", "Hold the smile. Water stays flat through frame 150."]
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "A",
+      "in": 0,
+      "out": 102,
+      "from": [0, 1.35, 1.47, 0, 0.88, 0, 57, 0],
+      "to": [0, 1.35, 1.47, 0, 0.88, 0, 57, 0],
+      "ease": "hold",
+      "frame": "High medium insert. Where is his half going?",
+      "focus": "Plate and the cork beneath the kettle.",
+      "action": "Rust sleeve sends both triangles from x=-.18 to x=.18. Jo looks left at the bare place.",
+      "set": "Sandwich in front of the glass kettle. Bare cork trivet.",
+      "light": "Low window left catches the waterline against dark plaster. Shadows fall right.",
+      "reflection": "Soft window strip on the glass. No reflected faces or steam before frame 151. Matte plate.",
+      "cut": "Widen on her raised glance to see the answer."
+    },
+    {
+      "id": "B",
+      "in": 102,
+      "out": 181,
+      "from": [0, 1.28, 2.13, 0, 1, 0, 54, 0],
+      "to": [0, 1.28, 2.13, 0, 1, 0, 54, 0],
+      "ease": "hold",
+      "frame": "Two-shot. See Dad speak and the kettle answer.",
+      "focus": "Keep lips and waterline legible together.",
+      "action": "Dad left, Jo right. Water surges once after the lie. Jo looks down. No camera jolt.",
+      "set": "Sandwich in front of the glass kettle. Bare cork trivet.",
+      "light": "Low window left catches the waterline against dark plaster. Shadows fall right.",
+      "reflection": "Soft window strip on the glass. No reflected faces or steam before frame 151. Matte plate.",
+      "cut": "Follow her eyes back to the same plate as the last bubble breaks."
+    },
+    {
+      "id": "C",
+      "in": 181,
+      "out": 264,
+      "from": [0, 1.35, 1.47, 0, 0.88, 0, 57, 0],
+      "to": [0, 1.35, 1.47, 0, 0.88, 0, 57, 0],
+      "ease": "hold",
+      "frame": "Repeat A. How much will she keep?",
+      "focus": "Deep focus across both hands and food.",
+      "action": "Jo moves only his triangle left onto the clean wooden board in front of him. Her half stays on the plate. His fingers curl around the gift.",
+      "set": "Sandwich in front of the glass kettle. Bare cork trivet.",
+      "light": "Low window left catches the waterline against dark plaster. Shadows fall right.",
+      "reflection": "Soft window strip on the glass. No reflected faces or steam before frame 151. Matte plate.",
+      "cut": "Hold through frame 263. End before a thank-you."
+    }
+  ],
+  "events": [
+    [14, 36, 45, "act", "Dad slides plate across the centre."],
+    [45, 45, 53, "act", "Jo catches the opposite rim and steadies it."],
+    [53, 53, 65, "act", "Dad releases the plate, then draws his hand back."],
+    [102, 106, 111, "act", "Dad takes a small breath. Jo waits."],
+    [151, 158, 181, "act", "First bubble at 151, rolling boil by 158. Settle by 180."],
+    [151, 160, 181, "fx", "Short wet burble, no whistle. Fade tail by 181."],
+    [164, 172, 181, "act", "Jo looks from kettle to food."],
+    [181, 194, 201, "act", "Left thumb and fingers pinch the near-left triangle at 194. Lift clear by 200."],
+    [201, 224, 230, "act", "Travel left. Bread meets wood at 224."],
+    [230, 230, 231, "act", "Jo releases the triangle."],
+    [231, 244, 251, "act", "Dad gently closes fingers against crust at 244."],
+    [251, 256, 264, "act", "Both hands still, one half apiece."]
+  ],
+  "mix": [
+    [0, null, -13, null],
+    [150, null, -13, null],
+    [151, null, -13, -9],
+    [161, null, -13, -9],
+    [181, null, -18, null],
+    [264, null, -18, null]
+  ],
+  "quiet": [
+    [181, 264, "Only faint room air. Let the returned half speak."]
+  ],
+  "soundCaptions": [
+    [
+      151,
+      181,
+      "[kettle boils]"
+    ]
+  ]
+}

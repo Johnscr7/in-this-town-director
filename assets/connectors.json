@@ -1,0 +1,133 @@
+[
+  {
+    "id": "format_examples",
+    "tools": [
+      "vidiq_youtube_search",
+      "vidiq_channel_videos",
+      "vidiq_outliers",
+      "vidiq_instagram_tiktok_outlier_search"
+    ],
+    "mode": "metered-read",
+    "input": "public query, format and time window",
+    "output": "comparison.csv with title, observation date and comparable counts",
+    "fallback": "use bundled findings or supplied URLs"
+  },
+  {
+    "id": "performance",
+    "tools": [
+      "vidiq_channel_analytics",
+      "vidiq_video_performance",
+      "vidiq_channel_analytics_extended"
+    ],
+    "mode": "private-read",
+    "input": "authorized channel, video IDs, age and metric window",
+    "output": "aggregate metrics and missing fields",
+    "fallback": "use owner export or leave unknown"
+  },
+  {
+    "id": "reference",
+    "tools": [
+      "video_understanding_get_metadata",
+      "video_understanding_video_view",
+      "vidiq_video_watch",
+      "vidiq_video_transcript",
+      "vidiq_watch_shortform_content"
+    ],
+    "mode": "read-or-metered",
+    "input": "approved clip reference and timestamp range",
+    "output": "observed timecodes with separate audio and visual evidence",
+    "fallback": "sample local frames and inspect the supplied transcript"
+  },
+  {
+    "id": "brief",
+    "tools": [
+      "google_drive_search",
+      "google_drive_get_document_text",
+      "google_drive_get_spreadsheet_range",
+      "chatgpt_space_read_page",
+      "github_fetch_file"
+    ],
+    "mode": "scoped-read",
+    "input": "authorized file, sheet range, page or repository path",
+    "output": "brief facts and provenance",
+    "fallback": "use files supplied to agent"
+  },
+  {
+    "id": "script_prep",
+    "tools": [
+      "vidiq_before_scripts_outlines_and_edits",
+      "vidiq_before_stating_script_length"
+    ],
+    "mode": "scoped-read",
+    "input": "requested script brief or clean text per live schema",
+    "output": "channel guidance or estimate, distinct from recorded duration",
+    "fallback": "time a spoken read"
+  },
+  {
+    "id": "speech",
+    "tools": [
+      "sound_list_voices",
+      "sound_generate_audio",
+      "sound_get_audio_result",
+      "vidiq_voiceover_list_voices",
+      "vidiq_voiceover_generate"
+    ],
+    "mode": "generation",
+    "input": "handoff.speech with an approved voice and confirmed language",
+    "output": "approved takes and any provider timing",
+    "fallback": "return voice sheet and clean script"
+  },
+  {
+    "id": "effects",
+    "tools": [
+      "sound_generate_audio",
+      "sound_get_audio_result",
+      "vidiq_sound_effect_search",
+      "vidiq_sound_effect_generate"
+    ],
+    "mode": "generation",
+    "input": "handoff.sound.effects excluding protected spans",
+    "output": "isolated spot files with transient offsets",
+    "fallback": "return cue list and use owned audio"
+  },
+  {
+    "id": "style_frames",
+    "tools": [
+      "higgsfield_estimate_image_cost",
+      "higgsfield_generate_image",
+      "canva_create_design",
+      "canva_edit_design",
+      "canva_read_design"
+    ],
+    "mode": "estimate-or-write",
+    "input": "handoff.panels plus cast, set and approved references",
+    "output": "selected shot panels and provenance",
+    "fallback": "use the local board and viewport stills"
+  },
+  {
+    "id": "motion_test",
+    "tools": [
+      "higgsfield_estimate_video_cost",
+      "higgsfield_generate_video",
+      "higgsfield_editing_room_get_timeline"
+    ],
+    "mode": "estimate-or-generation",
+    "input": "one selected shot, original cast references, pose and move",
+    "output": "short test and generation receipt",
+    "fallback": "block the shot in the local renderer"
+  },
+  {
+    "id": "production_log",
+    "tools": [
+      "google_drive_batch_update_spreadsheet",
+      "google_drive_batch_update_document",
+      "chatgpt_space_create_page",
+      "google_drive_upload_file",
+      "github_create_pull_request"
+    ],
+    "mode": "external-write",
+    "input": "approved destination, version and chosen local files",
+    "output": "saved document or change reference after verification",
+    "fallback": "deliver local output folder"
+  }
+]

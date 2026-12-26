@@ -1,0 +1,337 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "In This Town director board",
+  "description": "Input format. Follow schema validation with scripts/board.py --check for continuity, timeline and audio checks.",
+  "type": "object",
+  "required": [
+    "title",
+    "language",
+    "timing",
+    "fps",
+    "frames",
+    "source",
+    "research",
+    "cast",
+    "setPlan",
+    "lines",
+    "shots",
+    "events",
+    "mix",
+    "quiet"
+  ],
+  "properties": {
+    "title": {
+      "$ref": "#/definitions/text"
+    },
+    "language": {
+      "$ref": "#/definitions/text"
+    },
+    "timing": {
+      "enum": [
+        "planned",
+        "estimated",
+        "aligned",
+        "verified"
+      ]
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 240
+    },
+    "frames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source": {
+      "$ref": "#/definitions/text"
+    },
+    "research": {
+      "$ref": "#/definitions/text"
+    },
+    "cast": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/definitions/text"
+      }
+    },
+    "setPlan": {
+      "$ref": "#/definitions/text"
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/line"
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/shot"
+      }
+    },
+    "events": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/definitions/event"
+      }
+    },
+    "mix": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "#/definitions/mixKey"
+      }
+    },
+    "quiet": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/definitions/interval"
+      }
+    },
+    "soundCaptions": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/definitions/interval"
+      }
+    }
+  },
+  "definitions": {
+    "frame": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "gain": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": -120,
+      "maximum": 24
+    },
+    "camera": {
+      "title": "Eye xyz, aim xyz, vertical FOV and local roll in degrees",
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "exclusiveMaximum": 180
+        },
+        {
+          "type": "number"
+        }
+      ],
+      "additionalItems": false
+    },
+    "word": {
+      "title": "Onset, exclusive end, token, delivery, gesture",
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": [
+        {
+          "$ref": "#/definitions/frame"
+        },
+        {
+          "$ref": "#/definitions/frame"
+        },
+        {
+          "type": "string",
+          "pattern": "^\\S+$"
+        },
+        {
+          "$ref": "#/definitions/text"
+        },
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "additionalItems": false
+    },
+    "line": {
+      "type": "object",
+      "required": [
+        "speaker",
+        "intent",
+        "words"
+      ],
+      "properties": {
+        "speaker": {
+          "$ref": "#/definitions/text"
+        },
+        "intent": {
+          "$ref": "#/definitions/text"
+        },
+        "words": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/word"
+          }
+        }
+      }
+    },
+    "shot": {
+      "type": "object",
+      "required": [
+        "id",
+        "in",
+        "out",
+        "frame",
+        "from",
+        "to",
+        "ease",
+        "focus",
+        "action",
+        "set",
+        "light",
+        "reflection",
+        "cut"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/text"
+        },
+        "in": {
+          "$ref": "#/definitions/frame"
+        },
+        "out": {
+          "$ref": "#/definitions/frame"
+        },
+        "frame": {
+          "$ref": "#/definitions/text"
+        },
+        "from": {
+          "$ref": "#/definitions/camera"
+        },
+        "to": {
+          "$ref": "#/definitions/camera"
+        },
+        "ease": {
+          "enum": [
+            "hold",
+            "linear",
+            "smooth"
+          ]
+        },
+        "focus": {
+          "$ref": "#/definitions/text"
+        },
+        "action": {
+          "$ref": "#/definitions/text"
+        },
+        "set": {
+          "$ref": "#/definitions/text"
+        },
+        "light": {
+          "$ref": "#/definitions/text"
+        },
+        "reflection": {
+          "$ref": "#/definitions/text"
+        },
+        "cut": {
+          "$ref": "#/definitions/text"
+        }
+      }
+    },
+    "event": {
+      "title": "Start, peak, exclusive end, event kind, direction",
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": [
+        {
+          "$ref": "#/definitions/frame"
+        },
+        {
+          "$ref": "#/definitions/frame"
+        },
+        {
+          "$ref": "#/definitions/frame"
+        },
+        {
+          "enum": [
+            "act",
+            "focus",
+            "light",
+            "fx"
+          ]
+        },
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "additionalItems": false
+    },
+    "mixKey": {
+      "title": "Frame, score dB, room dB, effects dB. Null is mute.",
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": [
+        {
+          "$ref": "#/definitions/frame"
+        },
+        {
+          "$ref": "#/definitions/gain"
+        },
+        {
+          "$ref": "#/definitions/gain"
+        },
+        {
+          "$ref": "#/definitions/gain"
+        }
+      ],
+      "additionalItems": false
+    },
+    "interval": {
+      "title": "Start, exclusive end, description",
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": [
+        {
+          "$ref": "#/definitions/frame"
+        },
+        {
+          "$ref": "#/definitions/frame"
+        },
+        {
+          "$ref": "#/definitions/text"
+        }
+      ],
+      "additionalItems": false
+    }
+  }
+}

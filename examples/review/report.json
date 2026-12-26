@@ -1,0 +1,15 @@
+{
+  "status": "checked",
+  "timing": "planned",
+  "fps": 30,
+  "frames": 735,
+  "shots": 9,
+  "tokens": 32,
+  "intervals": 109,
+  "unverified": [
+    "spoken sync",
+    "visual staging",
+    "actual sound levels",
+    "audience response"
+  ]
+}
